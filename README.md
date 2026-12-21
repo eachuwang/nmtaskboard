@@ -1,5 +1,7 @@
 # 日新看板
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 把待办、协作过程和工作报告留在同一个工作区。日新看板支持任务看板与列表、多人协作、项目管理和 AI 辅助整理，使用中文毛玻璃界面，数据保存在自己管理的 PostgreSQL 中。
 
 [快速开始](#快速开始) · [日常使用](#日常使用) · [自定义状态](#自定义状态流程) · [服务器部署](#服务器部署) · [开发与维护](#开发与维护) · [更新日志](CHANGELOG.md)
@@ -219,4 +221,4 @@ docker save --platform linux/amd64 -o docker/nmtaskboard-linux-amd64.tar nmtaskb
 
 ## 许可
 
-[MIT](LICENSE) © 2026 Joewang
+[MITNC-1.0](LICENSE) © 2026 eachuwang

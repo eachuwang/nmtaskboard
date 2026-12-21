@@ -2,6 +2,7 @@
   "name": "nmtaskboard",
   "version": "2.6.7",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "description": "日新看板 — 记录工作待办、AI 智能建任务、生成工作周报",
   "scripts": {
